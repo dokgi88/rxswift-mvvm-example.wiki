@@ -5,7 +5,7 @@
 <br/>
 ### 2.type
 **type은 첫글자는 대문자로 시작하고 동사형을 적습니다.**
-      * Add
+   * Add
 * Update
 * Delete
 * Rename
